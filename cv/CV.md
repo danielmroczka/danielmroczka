@@ -92,7 +92,7 @@ Passion-driven Senior Software Engineer with over 25 years of experience designi
 
 **Tech:** Java, Java EE, Hibernate, SQL, Oracle
 
-### OpenJaw Technologies — Senior Software Engineer
+### [OpenJaw Technologies](https://www.openjawtech.com/) — Senior Software Engineer
 *Feb 2014 – Sep 2014 · Ireland / Remote*  
 *Domain: TravelTech · Airlines*
 
@@ -109,14 +109,14 @@ Passion-driven Senior Software Engineer with over 25 years of experience designi
 
 **Tech:** Java, Spring, Hibernate, MySQL, Maven
 
-### Sabre Holdings — Senior Java Developer / Analyst
+### [Sabre Holdings](https://www.sabre.com/) — Senior Java Developer / Analyst
 *Sep 2008 – Jul 2013 · Kraków, Poland*  
 *Domain: TravelTech · Enterprise*
 
 - Designed and developed Traveler Profile Admin, Agent, and User Roles applications from scratch to production release.
 - Led technical design, mentored developers and newcomers, and participated in technical recruitment.
 
-**Tech:** Java, Java EE, Spring, Hibernate, Oracle, SOAP/REST, Agile
+**Tech:** Java, Java EE, Spring, Hibernate, GWT, Adobe Flex, SOAP, REST APIs, Maven, Oracle, Agile
 
 ### InLoop sp. z o.o. — Head Programmer / Project Manager
 *Apr 2007 – Aug 2008 · Poland*  
@@ -140,7 +140,7 @@ Passion-driven Senior Software Engineer with over 25 years of experience designi
 
 - Developed **McSpalWin**, a petrol station management system deployed across 1,600+ **PKN ORLEN S.A.** stations (sales, customer management, and payments modules).
 
-**Tech:** Java, C/C++, SQL, MS SQL Server
+**Tech:** Delphi, SQL, MS SQL Server
 
 ### Applied Mathematics Agency — Software Developer
 *Jan 2001 – Sep 2002 · Poland*  
@@ -148,7 +148,7 @@ Passion-driven Senior Software Engineer with over 25 years of experience designi
 
 - Developed **Berberis** (CRM) and **IRIS** (online ticket reservation system for International Travel Company Jordan).
 
-**Tech:** Java, SQL, Web Technologies
+**Tech:** Delphi, SQL, Web Technologies
 
 ---
 
