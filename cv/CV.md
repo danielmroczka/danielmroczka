@@ -38,87 +38,126 @@ Passion-driven Senior Software Engineer with over 25 years of experience designi
 ## Professional Experience
 
 ### [Erste Digital GmbH](https://www.erstedigital.com/) — Senior Java Developer
-*Apr 2023 – Present · Vienna, Austria*
+*Apr 2023 – Present · Vienna, Austria*  
+*Domain: Banking · FinTech*
 
 - Member of the George Banking Transaction Team, responsible for providing reliable financial transaction data for the George banking platform.
 - Designing and maintaining high-throughput backend services in a regulated banking environment.
 
+**Tech:** Java, Spring Boot, Microservices, PostgreSQL, Kubernetes, Docker, Git
+
 ### [Dynatrace Austria GmbH](https://www.dynatrace.com/) — Senior Java Developer
-*Mar 2021 – Mar 2023 · Vienna, Austria*
+*Mar 2021 – Mar 2023 · Vienna, Austria*  
+*Domain: Observability · Distributed Systems*
 
 - Co-engineered **Grail**, Dynatrace's 3rd-generation distributed storage for logs and metrics (released October 2022).
 - Contributed to scaling and distributing high-volume data ingestion pipelines.
 - Member of the Engineering Productivity Guild, driving operational readiness, self-monitoring, dashboards, and inter-team collaboration ahead of production launch.
 
+**Tech:** Java, Distributed Systems, Kubernetes, Docker, Gradle, Observability
+
 ### [iov42](https://iov42.com/) — Senior Java Developer
-*Aug 2019 – Feb 2021 · Vienna, Austria*
+*Aug 2019 – Feb 2021 · Vienna, Austria*  
+*Domain: Blockchain · RegTech*
 
 - Built application prototypes and internal microservices on top of iov42's core Blockchain platform for investor demonstrations.
 - Delivered **Carbon Credit Ecosystem (CCE)** for secure carbon credit issuance and **Know Your Customer (KYC)** solutions for Banking and Telecommunications.
 
+**Tech:** Java, Spring Boot, Microservices, Blockchain, REST APIs, Docker
+
 ### [Automic GmbH (Broadcom Inc.)](https://automic.com/) — Senior Java Engineer
-*Feb 2018 – Apr 2019 · Vienna, Austria*
+*Feb 2018 – Apr 2019 · Vienna, Austria*  
+*Domain: Enterprise Automation*
 
 - Implemented new features in the Rule Engine as part of the Intelligence Automation team.
 - Maintained and enhanced the Automation Web Interface (AWI) platform.
 
+**Tech:** Java, Spring, Vaadin, REST APIs, Oracle, Git
+
 ### [EBCONT enterprise technologies GmbH](https://www.ebcont.com/) — Senior Java EE Consultant
-*Nov 2016 – Jan 2018 · Vienna, Austria*
+*Nov 2016 – Jan 2018 · Vienna, Austria*  
+*Domain: Finance · Media · Public Sector*
 
 - Delivered new features for the IPS application (**KSV1870**).
 - Built the **Red Bull Studio** booking application from scratch for Red Bull.
 - Implemented new capabilities in the **e-zoll** (e-customs) system for **Bundesrechenzentrum (BRZ)**.
 
+**Tech:** Java EE, Spring, Hibernate, JPA, WildFly, Oracle, REST/SOAP
+
 ### LEROX Datenverarbeitung GmbH (Roxcel Group) — Senior Java Developer
-*Jan 2015 – Oct 2016 · Vienna, Austria*
+*Jan 2015 – Oct 2016 · Vienna, Austria*  
+*Domain: Accounting · ERP*
 
 - Full-cycle development of the **JAbacus** bookkeeping software.
 
+**Tech:** Java, Java EE, Hibernate, SQL, Oracle
+
 ### OpenJaw Technologies — Senior Software Engineer
-*Feb 2014 – Sep 2014 · Ireland / Remote*
+*Feb 2014 – Sep 2014 · Ireland / Remote*  
+*Domain: TravelTech · Airlines*
 
 - Built the Event Booking Mobile Web Application (Proof of Concept).
 - Developed core platform features and delivered enhancements for **S7 Airlines**.
 
+**Tech:** Java, Spring, XML/XSD, SOAP, REST APIs
+
 ### Anachron — Senior Java Developer
-*Sep 2013 – Jan 2014 · Poland*
+*Sep 2013 – Jan 2014 · Poland*  
+*Domain: FinTech · E-Invoicing*
 
 - Developed e-invoicing SaaS applications and helped establish the Polish engineering office as one of the first local hires.
 
+**Tech:** Java, Spring, Hibernate, MySQL, Maven
+
 ### Sabre Holdings — Senior Java Developer / Analyst
-*Sep 2008 – Jul 2013 · Kraków, Poland*
+*Sep 2008 – Jul 2013 · Kraków, Poland*  
+*Domain: TravelTech · Enterprise*
 
 - Designed and developed Traveler Profile Admin, Agent, and User Roles applications from scratch to production release.
 - Led technical design, mentored developers and newcomers, and participated in technical recruitment.
 
+**Tech:** Java, Java EE, Spring, Hibernate, Oracle, SOAP/REST, Agile
+
 ### InLoop sp. z o.o. — Head Programmer / Project Manager
-*Apr 2007 – Aug 2008 · Poland*
+*Apr 2007 – Aug 2008 · Poland*  
+*Domain: Industrial · Energy*
 
 - Designed and developed an industrial expert system for detecting failures in hydraulic and mechanical systems (**Statoil**), collaborating closely with domain consultants.
 
+**Tech:** Java, Algorithms, SQL
+
 ### Fortis Bank Polska S.A. (BNP Paribas Fortis) — Software Developer
-*Nov 2006 – Mar 2007 · Poland*
+*Nov 2006 – Mar 2007 · Poland*  
+*Domain: Banking*
 
 - Designed and developed the Core Banking Retail Application based on T24 within the Application Development Group.
 
+**Tech:** Java, T24, Oracle, SQL
+
 ### McComp S.A. — Software Developer
-*Oct 2002 – Jun 2005 · Poland*
+*Oct 2002 – Jun 2005 · Poland*  
+*Domain: Retail · Petrol*
 
 - Developed **McSpalWin**, a petrol station management system deployed across 1,600+ **PKN ORLEN S.A.** stations (sales, customer management, and payments modules).
 
+**Tech:** Java, C/C++, SQL, MS SQL Server
+
 ### Applied Mathematics Agency — Software Developer
-*Jan 2001 – Sep 2002 · Poland*
+*Jan 2001 – Sep 2002 · Poland*  
+*Domain: CRM · Travel*
 
 - Developed **Berberis** (CRM) and **IRIS** (online ticket reservation system for International Travel Company Jordan).
+
+**Tech:** Java, SQL, Web Technologies
 
 ---
 
 ## Education
 
-- **Postgraduate Studies in Economy (Financial Markets Analysis & Investment Advice)** — Cracow University of Economics (2007 – 2008)
-- **M.Sc. in Computer Science (Computer Systems)** — AGH University of Science and Technology, Kraków (2003 – 2006)  
+- **2007 – 2008 · Postgraduate Studies in Economy (Financial Markets Analysis & Investment Advice)** — Cracow University of Economics
+- **2003 – 2006 · M.Sc. in Computer Science (Computer Systems)** — AGH University of Science and Technology, Kraków  
   *Thesis: Application of Neural Network Data Exploration Methods for Stock Market Data Forecasting and Analysis*
-- **B.Sc. in Electronics and Telecommunications** — AGH University of Science and Technology, Kraków (1998 – 2003)  
+- **1998 – 2003 · B.Sc. in Electronics and Telecommunications** — AGH University of Science and Technology, Kraków  
   *Thesis: Acoustic signal processing in distributed network TCP/IP*
 
 ---
@@ -140,6 +179,10 @@ Passion-driven Senior Software Engineer with over 25 years of experience designi
 - **Reference Letters:** [Verified Employer Recommendations](../references/REFERENCES.md)
 - **Side Project:** [Auto WiFi Tethering](https://play.google.com/store/apps/details?id=com.labs.dm.auto_tethering) — Android application for sharing internet connections (2016 – 2019)
 - **Languages:** Polish (Native), English (Advanced), German (Basic)
+
+---
+
+Let's talk about opportunities! Reach me by email: [daniel.mroczka@gmail.com](mailto:daniel.mroczka@gmail.com)
 
 ---
 
