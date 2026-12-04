@@ -1,14 +1,12 @@
 <div align="center">
 
-# Daniel Mroczka
-
 ### Senior Java Developer
 **Vienna, Austria / Kraków, Poland**
 
-[![Email](https://img.shields.io/badge/Email-daniel.mroczka%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:daniel.mroczka@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-danielmroczka-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danielmroczka)
-[![GitHub](https://img.shields.io/badge/GitHub-danielmroczka-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/danielmroczka)
-[![Download CV](https://img.shields.io/badge/Download_CV-PDF-E34F26?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](DANIEL%20MROCZKA%20CV%202026%20-%20Java%20Developer.pdf)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:daniel.mroczka@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danielmroczka)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/danielmroczka)
+[![CV (PDF)](https://img.shields.io/badge/CV_(PDF)-E34F26?style=flat&logo=adobeacrobatreader&logoColor=white)](DANIEL%20MROCZKA%20CV%202026%20-%20Java%20Developer.pdf)
 
 </div>
 
