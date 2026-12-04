@@ -111,7 +111,7 @@ Passion-driven Senior Java Developer with over 25 years of experience in Java SE
 
 **Tech:** Java, Spring, XML/XSD, SOAP, REST APIs
 
-### Anachron — Senior Java Developer
+### Anachron (now [Billtrust](https://www.billtrust.com/)) — Senior Java Developer
 *Sep 2013 – Jan 2014 · Poland*  
 *Domain: FinTech · E-Invoicing*
 
