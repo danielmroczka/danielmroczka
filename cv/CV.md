@@ -1,5 +1,67 @@
-<div style="display: flex; align-items: center; gap: 24px; flex-wrap: wrap; margin-bottom: 16px;">
-<img src="media/photo.jpeg" alt="Daniel Mroczka" width="120px" height="120px" style="width: 120px; height: 120px; border-radius: 8px;" />
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+.markdown-body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  color: #1e293b;
+  line-height: 1.65;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.markdown-body h1:first-child {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #0f172a !important;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 12px;
+}
+.markdown-body h2 {
+  font-weight: 700;
+  color: #0f172a;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 6px;
+  margin-top: 32px;
+}
+.markdown-body h3 {
+  font-weight: 600;
+  color: #1e293b;
+  margin-top: 22px;
+}
+.markdown-body table {
+  border-collapse: collapse;
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+.markdown-body table th {
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-weight: 600;
+}
+.markdown-body table td, .markdown-body table th {
+  border: 1px solid #e2e8f0;
+  padding: 10px 14px;
+}
+.markdown-body a {
+  color: #2563eb;
+  text-decoration: none;
+}
+.markdown-body a:hover {
+  text-decoration: underline;
+}
+.cv-photo {
+  width: 120px !important;
+  height: 120px !important;
+  min-width: 120px !important;
+  max-width: 120px !important;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+</style>
+
+<div style="display: flex; align-items: center; gap: 24px; flex-wrap: wrap; margin-bottom: 20px; padding: 16px 20px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px;">
+<img class="cv-photo" src="media/photo.jpeg" alt="Daniel Mroczka" width="120" height="120" />
 <div>
 <h2 style="margin-top: 0; border-bottom: none;">Senior Java Developer</h2>
 <p style="margin: 4px 0 12px 0;"><strong>Vienna, Austria / Kraków, Poland</strong></p>
