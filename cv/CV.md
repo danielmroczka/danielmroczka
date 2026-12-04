@@ -1,14 +1,20 @@
-<div align="center">
-
-### Senior Java Developer
-**Vienna, Austria / Kraków, Poland**
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:daniel.mroczka@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danielmroczka)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/danielmroczka)
-[![CV (PDF)](https://img.shields.io/badge/CV_(PDF)-E34F26?style=flat&logo=adobeacrobatreader&logoColor=white)](DANIEL%20MROCZKA%20CV%202026%20-%20Java%20Developer.pdf)
-
-</div>
+<table>
+  <tr>
+    <td style="border: none; vertical-align: middle; padding-right: 20px;">
+      <img src="media/photo.jpeg" alt="Daniel Mroczka" width="115" style="border-radius: 8px;" />
+    </td>
+    <td style="border: none; vertical-align: middle;">
+      <h2 style="margin-top: 0; border-bottom: none;">Senior Java Developer</h2>
+      <p><strong>Vienna, Austria / Kraków, Poland</strong></p>
+      <p>
+        <a href="mailto:daniel.mroczka@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+        <a href="https://www.linkedin.com/in/danielmroczka"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+        <a href="https://github.com/danielmroczka"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
+        <a href="DANIEL%20MROCZKA%20CV%202026%20-%20Java%20Developer.pdf"><img src="https://img.shields.io/badge/CV_(PDF)-E34F26?style=flat&logo=adobeacrobatreader&logoColor=white" alt="CV (PDF)" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
