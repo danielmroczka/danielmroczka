@@ -1,8 +1,16 @@
+<div align="center">
+
 # Daniel Mroczka
 
-**Senior Software Engineer & Cloud Solutions Architect**
+### Senior Java Developer
+**Vienna, Austria / Kraków, Poland**
 
-**Location:** Vienna, Austria &nbsp;|&nbsp; **Email:** [daniel.mroczka@gmail.com](mailto:daniel.mroczka@gmail.com) &nbsp;|&nbsp; **LinkedIn:** [linkedin.com/in/danielmroczka](https://www.linkedin.com/in/danielmroczka) &nbsp;|&nbsp; **GitHub:** [github.com/danielmroczka](https://github.com/danielmroczka) &nbsp;|&nbsp; **PDF:** [Download CV (PDF)](DANIEL%20MROCZKA%20CV%202026%20-%20Java%20Developer.pdf)
+[![Email](https://img.shields.io/badge/Email-daniel.mroczka%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:daniel.mroczka@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-danielmroczka-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danielmroczka)
+[![GitHub](https://img.shields.io/badge/GitHub-danielmroczka-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/danielmroczka)
+[![Download CV](https://img.shields.io/badge/Download_CV-PDF-E34F26?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](DANIEL%20MROCZKA%20CV%202026%20-%20Java%20Developer.pdf)
+
+</div>
 
 ---
 
@@ -10,7 +18,7 @@
 
 - **25+ years** of software engineering experience across Banking/Finance, Observability, Blockchain, Automation, and TravelTech
 - **Java & Distributed Systems:** Deep expertise in Java SE/EE, Spring Boot, high-throughput data ingestion, and microservices
-- **Multi-Cloud & Kubernetes:** Certified across Google Cloud (ACE, PCA, PCD, PDE, MLE, PCNE, PCSE, CDL, GAIL), AWS, Azure, OCI, and CKAD
+- **Multi-Cloud & Kubernetes:** Certified across Google Cloud (ACE, PCA, PCD, PDE, MLE, PCNE, PCDE, PCSE, CDL, GAIL), AWS, Azure, OCI, and CKAD
 - **Algorithmic Excellence:** 20 Golden and 7 Silver [Codility Awards](../codility/CODILITY.md)
 - **Global Perspective:** Extensive experience in international, distributed teams across Austria, Poland, UK, Ireland, and the US
 
@@ -18,20 +26,22 @@
 
 ## Summary
 
-Passion-driven Senior Software Engineer with over 25 years of experience designing, building, and scaling production systems in the aviation/travel, petrol, automation, consulting, observability, and banking industries. Specialized in the Java ecosystem, cloud-native architectures, and high-scale distributed data processing, with a strong focus on code quality, resilience, and effective cross-team collaboration.
+Passion-driven Senior Java Developer with over 25 years of experience in Java SE, Java EE, and Databases—designing, building, and scaling production systems across the aviation/travel, petrol, automation, consulting, observability, finance, and banking industries. Experienced in start-ups, medium, and large enterprises, including 18+ years in international teams and projects.
 
 ---
 
 ## Core Skills
 
-- **Languages:** Java, Groovy, Kotlin, SQL, PL/SQL
-- **Frameworks & Backend:** Spring (Core, Boot, Data, Cloud, MVC), Java EE / Jakarta EE (CDI, EJB, JAX-RS, JAX-WS, JMS), Hibernate, JPA, JDBC
-- **Cloud & DevOps:** Google Cloud Platform (GCP), AWS, Microsoft Azure, Oracle Cloud (OCI), Kubernetes, Docker, Terraform, Jenkins, TeamCity
-- **Databases:** PostgreSQL, Oracle, MySQL, MS SQL Server, Apache Cassandra, MongoDB, Neo4j, BigQuery, H2
-- **Integration & Messaging:** REST APIs, SOAP, XML/XSD, JMS, Microservices, Event-Driven Architecture
-- **Testing & Quality:** JUnit, Mockito, TestNG, JMeter, TDD, SonarQube, Checkstyle, PMD, FindBugs
-- **Build & VCS:** Gradle, Maven, Git (GitHub, GitLab, Bitbucket)
-- **Methodologies & Architecture:** Agile (Scrum, Kanban), Domain-Driven Design, Design Patterns (GoF), Clean Code, Observability
+| Category | Technologies & Tools |
+| :--- | :--- |
+| **Languages** | Java, Groovy, Kotlin, SQL, PL/SQL |
+| **Frameworks & Backend** | Spring (Core, Boot, Data, Cloud, MVC), Java EE / Jakarta EE (CDI, EJB, JAX-RS, JAX-WS, JMS), Hibernate, JPA, JDBC |
+| **Cloud & DevOps** | Google Cloud Platform (GCP), AWS, Microsoft Azure, Oracle Cloud (OCI), Kubernetes, Docker, Terraform, Jenkins, TeamCity |
+| **Databases** | PostgreSQL, Oracle, MySQL, MS SQL Server, Apache Cassandra, MongoDB, Neo4j, BigQuery, H2 |
+| **Integration & Messaging** | REST APIs, SOAP, XML/XSD, JMS, Microservices, Event-Driven Architecture |
+| **Testing & Quality** | JUnit, Mockito, TestNG, JMeter, TDD, SonarQube, Checkstyle, PMD, FindBugs |
+| **Build & VCS** | Gradle, Maven, Git (GitHub, GitLab, Bitbucket) |
+| **Methodologies & Architecture** | Agile (Scrum, Kanban), Domain-Driven Design, Design Patterns (GoF), Clean Code, Observability |
 
 ---
 
@@ -41,7 +51,7 @@ Passion-driven Senior Software Engineer with over 25 years of experience designi
 *Apr 2023 – Present · Vienna, Austria*  
 *Domain: Banking · FinTech*
 
-- Member of the George Banking Transaction Team, responsible for providing reliable financial transaction data for the George banking platform.
+- Responsible for development and maintenance of the **Transaction module** and **Country Adaptor**, supporting banking operations across seven countries in the CEE region.
 - Designing and maintaining high-throughput backend services in a regulated banking environment.
 
 **Tech:** Java, Spring Boot, Microservices, PostgreSQL, Kubernetes, Docker, Git
@@ -164,9 +174,9 @@ Passion-driven Senior Software Engineer with over 25 years of experience designi
 
 ## [Certifications](../certifications/CERTIFICATIONS.md)
 
-- **Google Cloud:** Associate Cloud Engineer (ACE), Professional Cloud Architect (PCA), Professional Cloud Developer (PCD), Professional Data Engineer (PDE), Professional Machine Learning Engineer (MLE), Professional Cloud Network Engineer (PCNE), Professional Cloud Security Engineer (PCSE), Cloud Digital Leader (CDL), Generative AI Leader (GAIL)
+- **Google Cloud:** Associate Cloud Engineer (ACE), Professional Cloud Architect (PCA), Professional Cloud Developer (PCD), Professional Data Engineer (PDE), Professional Machine Learning Engineer (MLE), Professional Cloud Network Engineer (PCNE), Professional Cloud DevOps Engineer (PCDE), Professional Cloud Security Engineer (PCSE), Cloud Digital Leader (CDL), Generative AI Leader (GAIL)
 - **AWS & Azure:** AWS Certified Cloud Practitioner; Microsoft Azure Fundamentals (AZ-900, DP-900, AI-900, SC-900)
-- **Oracle Cloud (OCI):** Foundations Associate, Developer Associate, Architect Associate, Architect Professional
+- **Oracle Cloud (OCI):** Foundations Associate, Developer Associate, Architect Associate, Architect Professional, AI Foundations Associate
 - **Kubernetes & DevOps:** Certified Kubernetes Application Developer (CKAD), GitHub Foundations
 - **Java:** Sun/Oracle SCJP, SCWCD, SCSNI, OCP Java EE 5 BCD, OCE Java EE 6 WSD, OCE Java EE 6 JPA
 - **Databases & Frameworks:** Apache Cassandra 3 Administrator & Developer Associate, Neo4j Certified Professional & 4.0, Vaadin 10/14/24
@@ -182,8 +192,11 @@ Passion-driven Senior Software Engineer with over 25 years of experience designi
 
 ---
 
-Let's talk about opportunities! Reach me by email: [daniel.mroczka@gmail.com](mailto:daniel.mroczka@gmail.com)
+<div align="center">
 
----
+**Let's talk about opportunities!**  
+Reach me by email at [daniel.mroczka@gmail.com](mailto:daniel.mroczka@gmail.com) or connect on [LinkedIn](https://www.linkedin.com/in/danielmroczka).
 
-###### Latest update: 03/12/2026
+*Latest update: 04/12/2026*
+
+</div>
