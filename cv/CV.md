@@ -1,5 +1,5 @@
 <div style="display: flex; align-items: center; gap: 24px; flex-wrap: wrap; margin-bottom: 16px;">
-<img src="media/photo.jpeg" alt="Daniel Mroczka" style="width: 120px; height: auto; border-radius: 8px; flex-shrink: 0;" />
+<img src="media/photo.jpeg" alt="Daniel Mroczka" width="120" height="120" style="width: 120px; height: 120px; min-width: 120px; border-radius: 8px; flex-shrink: 0; object-fit: cover;" />
 <div>
 <h2 style="margin-top: 0; border-bottom: none;">Senior Java Developer</h2>
 <p style="margin: 4px 0 12px 0;"><strong>Vienna, Austria / Kraków, Poland</strong></p>
